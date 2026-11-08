@@ -1,0 +1,2 @@
+serviceClass: com.example.gwtassettracker.GreetingService
+path: 919CB95195CBA92FFF6892CBA5938C79.gwt.rpc

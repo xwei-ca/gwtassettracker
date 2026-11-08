@@ -1,0 +1,3 @@
+# Module AssetTrackerGWT
+# RPC service class, partial path of RPC policy file
+com.example.gwtassettracker.GreetingService, 919CB95195CBA92FFF6892CBA5938C79.gwt.rpc

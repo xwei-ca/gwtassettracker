@@ -1,0 +1,13 @@
+binding: user.agent=safari
+Compiling module com.example.gwtassettracker.App
+   Unification traversed 1014 fields and methods and 683 types. 8 are considered part of the current module and 16 had all of their fields and methods traversed.
+   Compiling 1 permutation
+      Compiling permutation 0...
+      Linking per-type JS with 8 new/changed types.
+      Source Maps Enabled
+   Compile of permutations succeeded
+   Compilation succeeded -- 1.276s
+Linking into C:\Development\Projects\Maven\AssetTrackerGWT\gwtassettracker\target\gwt\codeserver\com.example.gwtassettracker.App\compile-2\war\AssetTrackerGWT; Writing extras to C:\Development\Projects\Maven\AssetTrackerGWT\gwtassettracker\target\gwt\codeserver\com.example.gwtassettracker.App\compile-2\extras\AssetTrackerGWT
+   Link succeeded
+   Linking succeeded -- 0.203s
+1.820s total -- Compile completed

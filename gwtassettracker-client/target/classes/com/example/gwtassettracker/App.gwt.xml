@@ -1,0 +1,8 @@
+<module rename-to="AssetTrackerGWT">
+  <inherits name="com.google.gwt.user.User"/>
+  <inherits name="com.google.gwt.user.theme.clean.Clean"/>
+  <inherits name="com.google.gwt.json.JSON"/>
+  <source path=""/>
+  <entry-point class="com.example.gwtassettracker.App"/>
+  <set-property name="user.agent" value="gecko1_8,safari"/>
+</module>
