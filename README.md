@@ -1,5 +1,5 @@
 # Project: "gwtassettracker" — A Minimal GWT Application
-This is a example GWT application to work with project [Asset Tracker](https://github.com/xwei-ca/assettracker). I will show how to call REST API end point from this small GWT application. 
+This is an example GWT application to work with project [Asset Tracker](https://github.com/xwei-ca/assettracker). I will show how to call REST API end point from this small GWT application. 
 
 ## What GWT is
 **GWT** compiles **Java to JavaScript**. You write Java, and the compiler produces optimized browser JS. It was Google's answer to building rich web apps in Java before modern JS frameworks matured.
