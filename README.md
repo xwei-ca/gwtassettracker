@@ -157,6 +157,13 @@ Because we added a textbox to enter the REST API url (the default value is `http
 ```
 Notice that we need to use **client-side** url validation because **GWT compiles Java to JavaScript**, so the **server-side approching won't work**.
 
+**Important**: add the **GWT JSON module** to `gwtassettracker-client\src\main\module.gwt.xml` because we will deal with json data from Asset Tracker REST API call in `gwtassettracker-client\src\main\java\com\example\gwtassettracker\App.java`:
+```
+  <!-- Add this line to handle JSONValue, JSONObject, etc. -->
+  <inherits name='com.google.gwt.json.JSON'/>
+```
+Missing this part will result **"No source code is available for type com.google.gwt.json.client.JSONValue"** error.
+
 Recompile (or let the code server hot-reload). The Asset Tracker REST API components appear in the browser — and they were written in **Java**, not JavaScript.
 
 **What to notice**: you used `com.google.gwt.user.client.Window` — a GWT class that maps to the browser's `window` object. The GWT SDK provides Java APIs for browser features.
